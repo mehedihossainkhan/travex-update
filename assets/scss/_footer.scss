@@ -1,0 +1,23 @@
+@use "common" as *;
+
+.footer-section{
+  background-color: rgba(25, 19, 5, 1);
+}
+.footer-wrap{
+  text-align: center;
+  h3{
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 120%;
+    color: #9D8957;
+    margin-bottom: 20px;
+  }
+  p{
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 130%;
+
+    color: #FFFFFF;
+
+  }
+}
